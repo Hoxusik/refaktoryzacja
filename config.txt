@@ -1,0 +1,4 @@
+mapWidth=25
+mapHeight=15
+NumberOfCars=5
+RockCount=10
